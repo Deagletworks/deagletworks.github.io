@@ -13,3 +13,5 @@
   C@I_Press アーキテクチャ統合パッケージのイメージ（ファブレス LSI-IP 提供モデル）<br>
   <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em>
 </p>
+<img width="1200" height="293" alt="image" src="https://github.com/user-attachments/assets/c0b5b22c-ca11-4b38-8a40-4520fb5882f1" />
+<img width="1965" height="480" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/ad66bcbc-98ce-4128-84d7-dc5d5cbdb478" />
