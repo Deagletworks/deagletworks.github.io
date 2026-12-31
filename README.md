@@ -17,4 +17,4 @@
 <img width="1965" height="480" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/ad66bcbc-98ce-4128-84d7-dc5d5cbdb478" />
 
 
-地底財産権: すべてのIPの最終帰属先および「Crystal-ARK-QPU by Deagletworks © Asset of Humanity」2026。
+知的財産権: すべてのIPの最終帰属先および「Crystal-ARK-QPU by Deagletworks © Asset of Humanity」2026。
