@@ -86,8 +86,8 @@ In gauge theories formulated over 16-dimensional sedenions, whenever residual sy
 
 | Control Mode | Algorithmic Configuration | Physical Mechanism | Target Markets & Impact |
 | :--- | :--- | :--- | :--- |
-| **Mode A: Lightweight & Transparent** | Core maximized ($\alpha_{\text{ZD}} = 0$); thin boundary barrier | Reflects & harvests flutter vibrations & low-frequency road noise without mass-law overhead | **Aerospace, EVs, High-Speed Rail**: 10–20% structural weight reduction, immense energy savings |
-| **Mode B: High-Strength & Fixed-CoG** | High-gain boundary barrier ($\alpha_{\text{ZD}} \to \text{Max}$) | Absorbs & scatters seismic P-waves & tsunami longitudinal momentum | **Civil Infrastructure, Fabs, Breakwaters**: High seismic resistance without massive concrete additions |
+| **Mode A: Lightweight & Transparent** | Core maximized αZD=0 ; thin boundary barrier | Reflects & harvests flutter vibrations & low-frequency road noise without mass-law overhead | **Aerospace, EVs, High-Speed Rail**: 10–20% structural weight reduction, immense energy savings |
+| **Mode B: High-Strength & Fixed-CoG** | High-gain boundary barrier αZD→Max | Absorbs & scatters seismic P-waves & tsunami longitudinal momentum | **Civil Infrastructure, Fabs, Breakwaters**: High seismic resistance without massive concrete additions |
 
 ---
 
@@ -129,16 +129,16 @@ CRYSTAL-ARK™は、単なる数値計算機ではありません。**16次元�
 ### 2. コア技術と物理原理
 
 #### 2.1 零因子対称性の破れ・縦波吸収と質量獲得
-16元数空間におけるゲージ理論では、残存対称性（$SU(3)_C \times U(1)_{\text{em}}$）が零因子部分空間と直交する領域では、ゲージ場は質量ゼロの純粋横波（偏極自由度2）として光速で伝播します（$q_\mu \mathcal{M}^\mu = 0$）：
-* **零因子多様体による対称性の破れ**: 空間境界に局所的な零因子注入係数（$\alpha_{\text{ZD}}$）を付与：
-  $$\langle\Phi\rangle = \frac{v}{\sqrt{2}}(e_1 + e_{10})$$
+16元数空間におけるゲージ理論では、残存対称性 SU(3)CxU(1)em が零因子部分空間と直交する領域では、ゲージ場は質量ゼロの純粋横波（偏極自由度2）として光速で伝播します qmuMμ=０：
+* **零因子多様体による対称性の破れ**: 空間境界に局所的な零因子注入係数 αZD を付与：
+  ＜Φ＞　＝　v/√２（e1+e10)
 * **「重たい波動」への進化**: 質量を獲得した粒子は、かつての縦波モード（1偏極）を自身の内部自由度として抱え込み、3つの偏極自由度を持つ「重たい波動（スピン1物質波）」へと進化します（ヒッグス機構の本質）。
-* **非結合ファインマン則とユニタリ性保証**: 二分木トポロジー対称化およびムーア＝ペンローズ擬似逆元プロパゲータ（$P_{\text{phys}}$）による保証。
+* **非結合ファインマン則とユニタリ性保証**: 二分木トポロジー対称化およびムーア＝ペンローズ擬似逆元プロパゲータ Pphys による保証。
 
 #### 2.2 ハードウェアRTL実装（Zynq UltraScale+ / PCIe XDMA 準拠）
-* **3チャネルttH並列評価コア (`tth_3channel_parallel_qpu_top`) [300 MHz]**: $H \to \gamma\gamma$、Multilepton、$H \to b\bar{b}$の3崩壊チャネルを同時並列評価。Plückerマージン調停およびゼロ因子危険監視（`channel_zd_hazards`）を実装。
+* **3チャネルttH並列評価コア (`tth_3channel_parallel_qpu_top`) [300 MHz]**: H→γγ、Multilepton、H→/bの3崩壊チャネルを同時並列評価。Plückerマージン調停およびゼロ因子危険監視（`channel_zd_hazards`）を実装。
 * **ゼロコピーDMAストリーミング (`axis_dma_tth_3ch_wrapper`)**: 背景事象をハードウェア内で即時放棄し、通過事象に物理複製困難関数（`best_qupuf_key`）および耐量子暗号（`best_pqc_signature`）を付与して512ビットパケット出力。
-* **SAW・VCSEL連環ブリッジ (`saw_vcsel_ring_bridge`)**: 光速同期（VCSEL：5 ns）と非相反弾性表面波遅延（マルチフェロイックSAW：~300 ns, $S_{21} \neq S_{12}$）を弾性位相ロックラッチで統合。
+* **SAW・VCSEL連環ブリッジ (`saw_vcsel_ring_bridge`)**: 光速同期（VCSEL：5 ns）と非相反弾性表面波遅延（マルチフェロイックSAW：~300 ns, S21/S12 を弾性位相ロックラッチで統合。
 
 ---
 
@@ -146,8 +146,8 @@ CRYSTAL-ARK™は、単なる数値計算機ではありません。**16次元�
 
 | 制御モード | アルゴリズム設定 | 物理的メカニズム | ターゲット市場と経済効果 |
 | :--- | :--- | :--- | :--- |
-| **モードA：軽量化・透過制御** | コア領域最大化（$\alpha_{\text{ZD}} = 0$）、薄層バリア化 | 構造重量に頼らず、フラッター振動や低周波ロードノイズを反射・回生 | **航空宇宙・EV・高速鉄道**: 機体・車体重量の10〜20%削減による燃費・電費の劇的向上 |
-| **モードB：高強度・固定重心制御** | 構造基礎に高ゲインバリア（$\alpha_{\text{ZD}} \to \text{Max}$） | 地震P波・津波の縦波運動量を強力に吸収・散乱 | **建築耐震・防波堤・精密工場**: コンクリート量に依存せず固定重心強度・動的剛性を飛躍的向上 |
+| **モードA：軽量化・透過制御** | コア領域最大化　αZD = 0、薄層バリア化 | 構造重量に頼らず、フラッター振動や低周波ロードノイズを反射・回生 | **航空宇宙・EV・高速鉄道**: 機体・車体重量の10〜20%削減による燃費・電費の劇的向上 |
+| **モードB：高強度・固定重心制御** | 構造基礎に高ゲインバリア　αZD→Max | 地震P波・津波の縦波運動量を強力に吸収・散乱 | **建築耐震・防波堤・精密工場**: コンクリート量に依存せず固定重心強度・動的剛性を飛躍的向上 |
 
 ---
 
