@@ -69,7 +69,7 @@ CRYSTAL-ARK™ is not a computational calculator; it is an active physical engin
 ### 2. Core Scientific Principles & Architecture
 
 #### 2.1 Symmetry Breaking, Zero-Divisor Manifold & Mass Acquisition
-In gauge theories formulated over 16-dimensional sedenions, whenever residual symmetries ($SU(3)_C \times U(1)_{\text{em}}$) remain orthogonal to the zero-divisor subspace, gauge fields propagate losslessly as massless transverse waves ($q_\mu \mathcal{M}^\mu = 0$):
+In gauge theories formulated over 16-dimensional sedenions, whenever residual symmetries SU(3)CxU(1)em remain orthogonal to the zero-divisor subspace, gauge fields propagate losslessly as massless transverse waves ($q_\mu \mathcal{M}^\mu = 0$):
 * **Symmetry Breaking via Zero-Divisor Manifold**: By injecting a localized "Zero-Divisor Coefficient ($\alpha_{\text{ZD}}$)" at spatial boundaries:
   $$\langle\Phi\rangle = \frac{v}{\sqrt{2}}(e_1 + e_{10})$$
 * **Evolution into "Heavy Waves"**: Particles acquiring mass absorb the former longitudinal mode (1 polarization degree of freedom) into their own internal degrees of freedom, transforming from 2 transverse polarizations into a 3-polarization massive state ($m_{\text{eff}} > 0$).
